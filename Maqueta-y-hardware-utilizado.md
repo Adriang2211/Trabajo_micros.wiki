@@ -6,6 +6,8 @@
 
 En esta sección se introducen brevemente los componentes que se han empleado en la construcción de la maqueta.
 
+![](https://github.com/Adriang2211/Trabajo_micros/blob/main/Trabajo_micros/Images_wiki/Esquema_general_maqueta_rev1.svg)
+
 ## Alimentación del sistema
 
 Para alimentar la maqueta, existen dos fuentes de alimentación. Por una parte, mediante un USB se proporcionan 5V a la placa de desarrollo con el PSoC, que a su vez reduce esta tensión a 3.3V. Por otra parte, para las etapas de potencia, se utiliza la corriente alterna de la red. Mediante un transformador monofásico de 50W, se reduce la tensión a 12Vac para mayor seguridad. Esto significa que las corrientes de pico rondarán los 17V. En consecuencia, el rectificador es capaz de proporcionar en la práctica alrededor de 16Vdc como máximo. Gracias a que es un rectificador controlado, por software, se limitará la tensión aplicada al motor elegido, que es de 12V como se explicará más adelante.
